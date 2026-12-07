@@ -1,0 +1,8 @@
+name,type,lat,lon,people_or_capacity
+Gate_West,exit,37.768019,-122.388519,10000
+Gate_East,exit,37.767833,-122.386333,8000
+P1_TerryFrancois_16th,pickup,37.767194,-122.386333,3000
+P2_TerryFrancois_North,pickup,37.770000,-122.386500,4000
+P3_3rd_Mariposa,pickup,37.764300,-122.388800,4500
+P4_Illinois_Mariposa,pickup,37.764400,-122.387100,3500
+P5_4thSt_North,pickup,37.769700,-122.391200,3500

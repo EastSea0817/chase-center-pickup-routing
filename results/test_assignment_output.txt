@@ -1,0 +1,22 @@
+PASS  1. real data: matches team table, P4 has 500 left, avg ~354 m
+PASS  2. all 18,000 placed, no pickup over capacity
+PASS  3. full point sends the rest to the next closest
+PASS  4. not enough seats: 40 people reported as unassigned
+
+Gate       Pickup  Walk(m)  People
+Gate_West  P3      468.4    4500
+Gate_West  P4      536.7    2000
+Gate_West  P5      429.6    3500
+Gate_East  P1      85.0     3000
+Gate_East  P2      223.9    4000
+Gate_East  P4      538.5    1000
+
+People at each pickup (seats left):
+  P1: 3000 (0 left)
+  P2: 4000 (0 left)
+  P3: 4500 (0 left)
+  P4: 3000 (500 left)
+  P5: 3500 (0 left)
+Average walk: 354.1 m
+
+All 4 tests passed.

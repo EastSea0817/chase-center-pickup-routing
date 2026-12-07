@@ -1,0 +1,13 @@
+# compiled programs
+code/load_test
+code/points_check
+code/test_heap
+code/distance_table
+code/test_dijkstra
+code/test_assignment
+code/main
+code/benchmark
+*.exe
+*.o
+__pycache__/
+.ipynb_checkpoints/

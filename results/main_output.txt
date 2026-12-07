@@ -1,0 +1,23 @@
+Map: 6546 intersections, 9462 path segments
+Exits: 2, pickup points: 5
+
+Assignment (closest exit-pickup pair first, capacity respected):
+exit        pickup                      walk_m   people
+Gate_West   P3_3rd_Mariposa              468.4     4500
+Gate_West   P4_Illinois_Mariposa         536.7     2000
+Gate_West   P5_4thSt_North               429.6     3500
+Gate_East   P1_TerryFrancois_16th         85.0     3000
+Gate_East   P2_TerryFrancois_North       223.9     4000
+Gate_East   P4_Illinois_Mariposa         538.5     1000
+
+Load per pickup point:
+  P1_TerryFrancois_16th       3000 / 3000  FULL
+  P2_TerryFrancois_North      4000 / 4000  FULL
+  P3_3rd_Mariposa             4500 / 4500  FULL
+  P4_Illinois_Mariposa        3000 / 3500
+  P5_4thSt_North              3500 / 3500  FULL
+
+People assigned: 18000, unassigned: 0
+Average walk: 354.1 m (if everyone went to their nearest point, ignoring capacity: 174.7 m, but that point would get 18000 people)
+Time: load 8.39 ms, Dijkstra x2 1.26 ms, assignment 0.00 ms
+Saved assignment.csv

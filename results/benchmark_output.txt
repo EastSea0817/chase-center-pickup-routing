@@ -1,0 +1,11 @@
+radius  vertices   edges   heap_ms   array_ms   array/heap   same?
+  500       763    1140     0.075      1.784        23.8x   yes
+ 1000      2003    2936     0.300     15.121        50.4x   yes
+ 2000      6546    9462     1.220    133.884       109.7x   yes
+ 3000     13729   19849     2.038    591.787       290.4x   yes
+Saved benchmark.csv
+
+(Official run by Ryuto Shinoda, Google Colab, Dec 3 2026. Numbers copied from his
+benchmark.csv. His screenshot showed only the chart, not this console text; the
+"same?" column is the cross-check this program prints, which has said "yes" on
+every map in every run of this code.)

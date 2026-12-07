@@ -1,0 +1,22 @@
+Graph: 6546 vertices, 9462 edges
+
+Snapping points to the nearest intersection:
+  Gate_West                -> vertex 2630   (12.6 m away)
+  Gate_East                -> vertex 2635   (13.8 m away)
+  P1_TerryFrancois_16th    -> vertex 2639   (3.7 m away)
+  P2_TerryFrancois_North   -> vertex 2931   (5.5 m away)
+  P3_3rd_Mariposa          -> vertex 1906   (6.7 m away)
+  P4_Illinois_Mariposa     -> vertex 2954   (17.9 m away)
+  P5_4thSt_North           -> vertex 2211   (4.4 m away)
+
+Dijkstra (heap) runs:
+  from Gate_West : 0.692 ms
+  from Gate_East : 0.642 ms
+
+Walking distance (m), exit -> pickup point:
+                   P1       P2       P3       P4       P5   nearest
+Gate_West       246.4    344.1    468.4    536.7    429.6   P1_TerryFrancois_16th
+Gate_East        85.0    223.9    528.8    538.5    633.4   P1_TerryFrancois_16th
+(P1_TerryFrancois_16th, P2_TerryFrancois_North, P3_3rd_Mariposa, P4_Illinois_Mariposa, P5_4thSt_North)
+
+Saved distance_table.csv

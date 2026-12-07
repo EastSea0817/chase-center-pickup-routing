@@ -1,0 +1,12 @@
+name        type    nearest vertex   meters away
+Gate_West	exit	2630		12.6315
+Gate_East	exit	2635		13.7623
+P1_TerryFrancois_16th	pickup	2639		3.7186
+P2_TerryFrancois_North	pickup	2931		5.51019
+P3_3rd_Mariposa	pickup	1906		6.74513
+P4_Illinois_Mariposa	pickup	2954		17.8589
+P5_4thSt_North	pickup	2211		4.35399
+
+Exits: 2, total people: 18000
+Pickup points: 5, total capacity: 18500
+OK: there is enough capacity for everyone.
